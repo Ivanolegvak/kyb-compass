@@ -1,7 +1,7 @@
 {
   "dataset": "KYB Compass",
-  "edition": "2026-11",
-  "updated": "2026-11-25",
+  "edition": "2026-12",
+  "updated": "2026-12-04",
   "license": "CC-BY-4.0",
   "check_parts": [
     {
@@ -118,21 +118,21 @@
         },
         {
           "rank": 8,
-          "slug": "endole",
-          "name": "Endole",
-          "score": 67.5
-        },
-        {
-          "rank": 9,
           "slug": "baselayer",
           "name": "Baselayer",
           "score": 65
         },
         {
-          "rank": 10,
+          "rank": 9,
           "slug": "thekyb",
           "name": "TheKYB",
           "score": 63.8
+        },
+        {
+          "rank": 10,
+          "slug": "endole",
+          "name": "Endole",
+          "score": 57.5
         },
         {
           "rank": 11,
@@ -250,6 +250,12 @@
         },
         {
           "rank": 29,
+          "slug": "footprint",
+          "name": "Footprint",
+          "score": 15
+        },
+        {
+          "rank": 29,
           "slug": "idenfy",
           "name": "iDenfy",
           "score": 15
@@ -285,51 +291,45 @@
           "score": 15
         },
         {
-          "rank": 36,
+          "rank": 37,
           "slug": "au10tix",
           "name": "AU10TIX",
           "score": 12.5
         },
         {
-          "rank": 36,
+          "rank": 37,
           "slug": "dun-bradstreet",
           "name": "Dun & Bradstreet",
           "score": 12.5
         },
         {
-          "rank": 38,
+          "rank": 37,
+          "slug": "kyc-hub",
+          "name": "KYC Hub",
+          "score": 12.5
+        },
+        {
+          "rank": 40,
           "slug": "first-aml",
           "name": "First AML",
           "score": 10
         },
         {
-          "rank": 38,
+          "rank": 40,
           "slug": "persona",
           "name": "Persona",
           "score": 10
         },
         {
-          "rank": 38,
+          "rank": 40,
           "slug": "signzy",
           "name": "Signzy",
           "score": 10
         },
         {
-          "rank": 41,
-          "slug": "footprint",
-          "name": "Footprint",
-          "score": 7.5
-        },
-        {
-          "rank": 42,
+          "rank": 43,
           "slug": "amiqus",
           "name": "Amiqus",
-          "score": 5
-        },
-        {
-          "rank": 42,
-          "slug": "kyc-hub",
-          "name": "KYC Hub",
           "score": 5
         }
       ]
@@ -567,6 +567,12 @@
         },
         {
           "rank": 34,
+          "slug": "footprint",
+          "name": "Footprint",
+          "score": 26.3
+        },
+        {
+          "rank": 34,
           "slug": "idenfy",
           "name": "iDenfy",
           "score": 26.3
@@ -584,40 +590,34 @@
           "score": 26.3
         },
         {
-          "rank": 38,
+          "rank": 39,
           "slug": "cobalt-intelligence",
           "name": "Cobalt Intelligence",
           "score": 23.1
         },
         {
-          "rank": 39,
+          "rank": 40,
           "slug": "au10tix",
           "name": "AU10TIX",
           "score": 21.9
         },
         {
           "rank": 40,
+          "slug": "kyc-hub",
+          "name": "KYC Hub",
+          "score": 21.9
+        },
+        {
+          "rank": 42,
           "slug": "first-aml",
           "name": "First AML",
           "score": 17.5
         },
         {
-          "rank": 40,
+          "rank": 42,
           "slug": "persona",
           "name": "Persona",
           "score": 17.5
-        },
-        {
-          "rank": 42,
-          "slug": "footprint",
-          "name": "Footprint",
-          "score": 13.1
-        },
-        {
-          "rank": 43,
-          "slug": "kyc-hub",
-          "name": "KYC Hub",
-          "score": 8.8
         }
       ]
     },
@@ -953,108 +953,108 @@
         },
         {
           "rank": 4,
+          "slug": "creditsafe",
+          "name": "Creditsafe",
+          "score": 95.6
+        },
+        {
+          "rank": 4,
           "slug": "socure",
           "name": "Socure",
           "score": 95.6
         },
         {
-          "rank": 6,
+          "rank": 7,
           "slug": "bureau",
           "name": "Bureau",
           "score": 91.3
         },
         {
-          "rank": 6,
+          "rank": 7,
           "slug": "idenfy",
           "name": "iDenfy",
           "score": 91.3
         },
         {
-          "rank": 6,
+          "rank": 7,
           "slug": "sardine",
           "name": "Sardine",
           "score": 91.3
         },
         {
-          "rank": 6,
+          "rank": 7,
           "slug": "sumsub",
           "name": "Sumsub",
           "score": 91.3
         },
         {
-          "rank": 6,
+          "rank": 7,
           "slug": "trulioo",
           "name": "Trulioo",
           "score": 91.3
         },
         {
-          "rank": 11,
+          "rank": 12,
           "slug": "didit",
           "name": "Didit",
           "score": 88.1
         },
         {
-          "rank": 12,
+          "rank": 13,
           "slug": "au10tix",
           "name": "AU10TIX",
           "score": 86.9
         },
         {
-          "rank": 13,
+          "rank": 14,
           "slug": "veriff",
           "name": "Veriff",
           "score": 85.9
         },
         {
-          "rank": 14,
+          "rank": 15,
           "slug": "moodys",
           "name": "Moody’s (Orbis, kompany)",
           "score": 75
         },
         {
-          "rank": 14,
+          "rank": 15,
           "slug": "smartsearch",
           "name": "SmartSearch",
           "score": 75
         },
         {
-          "rank": 16,
+          "rank": 17,
           "slug": "thekyb",
           "name": "TheKYB",
           "score": 72.8
         },
         {
-          "rank": 17,
+          "rank": 18,
           "slug": "alloy",
           "name": "Alloy",
           "score": 70.6
         },
         {
-          "rank": 17,
-          "slug": "creditsafe",
-          "name": "Creditsafe",
-          "score": 70.6
-        },
-        {
-          "rank": 17,
+          "rank": 18,
           "slug": "gbg",
           "name": "GBG",
           "score": 70.6
         },
         {
-          "rank": 17,
+          "rank": 18,
           "slug": "global-database",
           "name": "Global Database",
           "score": 70.6
         },
         {
-          "rank": 17,
+          "rank": 18,
           "slug": "lexisnexis",
           "name": "LexisNexis Risk Solutions",
           "score": 70.6
         },
         {
-          "rank": 17,
+          "rank": 18,
           "slug": "middesk",
           "name": "Middesk",
           "score": 70.6
@@ -1079,6 +1079,12 @@
         },
         {
           "rank": 26,
+          "slug": "footprint",
+          "name": "Footprint",
+          "score": 66.3
+        },
+        {
+          "rank": 26,
           "slug": "signicat",
           "name": "Signicat",
           "score": 66.3
@@ -1090,40 +1096,34 @@
           "score": 66.3
         },
         {
-          "rank": 28,
+          "rank": 29,
           "slug": "dun-bradstreet",
           "name": "Dun & Bradstreet",
           "score": 61.9
         },
         {
-          "rank": 28,
+          "rank": 29,
           "slug": "know-your-customer",
           "name": "Know Your Customer",
           "score": 61.9
         },
         {
-          "rank": 28,
+          "rank": 29,
           "slug": "kyckr",
           "name": "Kyckr",
           "score": 61.9
         },
         {
-          "rank": 31,
+          "rank": 32,
           "slug": "certaby",
           "name": "Certaby",
           "score": 60.9
         },
         {
-          "rank": 32,
+          "rank": 33,
           "slug": "kycaid",
           "name": "KYCAID",
           "score": 54.4
-        },
-        {
-          "rank": 33,
-          "slug": "footprint",
-          "name": "Footprint",
-          "score": 53.1
         },
         {
           "rank": 34,
@@ -1133,38 +1133,38 @@
         },
         {
           "rank": 35,
+          "slug": "kyc-hub",
+          "name": "KYC Hub",
+          "score": 46.9
+        },
+        {
+          "rank": 36,
           "slug": "ondorse",
           "name": "Ondorse",
           "score": 45.6
         },
         {
-          "rank": 36,
+          "rank": 37,
           "slug": "companystack",
           "name": "CompanyStack",
           "score": 41.3
         },
         {
-          "rank": 36,
+          "rank": 37,
           "slug": "enigma",
           "name": "Enigma",
           "score": 41.3
         },
         {
-          "rank": 38,
+          "rank": 39,
           "slug": "endole",
           "name": "Endole",
           "score": 36.9
         },
         {
-          "rank": 39,
+          "rank": 40,
           "slug": "amiqus",
           "name": "Amiqus",
-          "score": 33.8
-        },
-        {
-          "rank": 39,
-          "slug": "kyc-hub",
-          "name": "KYC Hub",
           "score": 33.8
         },
         {

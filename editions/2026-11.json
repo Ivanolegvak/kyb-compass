@@ -1835,7 +1835,7 @@
       "slug": "didit",
       "name": "Didit",
       "url": "https://didit.me",
-      "hq": "United States",
+      "hq": "San Francisco, United States",
       "kind": "kyc-kyb",
       "kind_label": "KYC platform with KYB",
       "ranked": true,
@@ -1869,7 +1869,7 @@
       "cost_5_checks_currency": "USD",
       "cost_5_checks_from": true,
       "cost_5_checks_eur": 9.08,
-      "note": "Ongoing AML monitoring re-screens people and businesses daily, $0.07 per person a year; transaction monitoring is offered too. Registry change monitoring is \"coming soon\". Headquarters in San Francisco; the terms also name a Spanish entity in Barcelona.",
+      "note": "Ongoing AML monitoring re-screens people and businesses daily, $0.07 per person a year; transaction monitoring is offered too. Registry change monitoring is \"coming soon\".",
       "checked_on": "2026-11-25",
       "source_labels": [
         "Didit: pricing",

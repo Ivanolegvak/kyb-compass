@@ -1,12 +1,12 @@
 # KYB Compass methodology
 
-Edition November 2026 (`2026-11`). The same rules apply to every ranked provider, SONAR (the publisher) included.
+Edition December 2026 (`2026-12`). The same rules apply to every ranked provider, SONAR (the publisher) included.
 
 ## Where the facts come from
 
 - Only each provider’s own product, pricing, documentation and legal pages, opened on the date in `checked_on` and listed in `source_urls`. No review sites, analyst reports, blogs or sales calls, and no paid sign-ups.
 - “Not stated” (`unknown`) means the pages opened do not say; it is not a claim that the feature is missing.
-- Prices are before VAT. Euro amounts use the ECB euro reference rates of 2026-11-16 (1 EUR = 0.8345 GBP = 1.1014 USD).
+- Prices are before VAT. Euro amounts use the ECB euro reference rates of 2026-12-03 (1 EUR = 0.834 GBP = 1.0827 USD).
 - Cost of 5 checks = 5 x the published price per check, or the monthly plan that includes 5 checks; `cost_5_checks_from` marks a starting price.
 - Each edition re-opens every source. A fact found wrong after publication is corrected in the same edition and listed in [CHANGELOG.md](CHANGELOG.md).
 
@@ -15,7 +15,7 @@ Edition November 2026 (`2026-11`). The same rules apply to every ranked provider
 Providers that sell a business check (kinds `kyb`, `kyc-kyb`, `credit-kyb`): 43 in this edition. Company data tools (`data`) and screening-only tools (`screening`) are listed with `ranked: false`, not ranked. Providers looked at and left out, with the reason:
 
 - Entrust Identity Verification (formerly Onfido) (https://www.entrust.com/products/identity-verification): Verifies people; no business verification on its pages.
-- Experian Business Express (https://www.experian.co.uk/business-express/small-business-home): Sells company credit reports (£24.99 ex VAT each); no KYB or AML check in the product.
+- Experian Business Express (https://www.experian.co.uk/business-express/small-business-home): Sells company credit reports; no KYB or AML check in the product.
 - Fourthline (https://www.fourthline.com/): Home page lists person verification, AML screening and fraud modules; no KYB product page found on its site.
 - FullCircl (https://www.fullcircl.com/): Site now redirects to nCino.
 - IDnow (https://www.idnow.io/): Home page lists only person identity, AML screening and data checks; no business verification.

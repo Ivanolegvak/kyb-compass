@@ -11,5 +11,488 @@
     "rankMoves": [],
     "criteriaChanges": [],
     "factChanges": []
+  },
+  "2026-12": {
+    "edition": "2026-12",
+    "previous": "2026-11",
+    "added": [
+      {
+        "slug": "topograph",
+        "name": "Topograph"
+      }
+    ],
+    "removed": [],
+    "newlyPriced": [],
+    "stoppedPricing": [],
+    "priceChanges": [
+      {
+        "slug": "know-your-customer",
+        "name": "Know Your Customer",
+        "before": "One-off company record from $19 (UK, Germany, Netherlands $19; France $89; highest band $119); US priced per state",
+        "after": "One-off company record from $9 (Germany $9; UK, Netherlands $19; France $89; highest band $119); US priced per state",
+        "cost5Before": "from $95",
+        "cost5After": "from $45"
+      }
+    ],
+    "exchangeRates": {
+      "before": "2026-11-16",
+      "after": "2026-12-03"
+    },
+    "rankMoves": [
+      {
+        "slug": "baselayer",
+        "name": "Baselayer",
+        "segment": "small-business",
+        "before": 9,
+        "after": 8
+      },
+      {
+        "slug": "thekyb",
+        "name": "TheKYB",
+        "segment": "small-business",
+        "before": 10,
+        "after": 9
+      },
+      {
+        "slug": "endole",
+        "name": "Endole",
+        "segment": "small-business",
+        "before": 8,
+        "after": 10
+      },
+      {
+        "slug": "footprint",
+        "name": "Footprint",
+        "segment": "small-business",
+        "before": 41,
+        "after": 29
+      },
+      {
+        "slug": "au10tix",
+        "name": "AU10TIX",
+        "segment": "small-business",
+        "before": 36,
+        "after": 37
+      },
+      {
+        "slug": "dun-bradstreet",
+        "name": "Dun & Bradstreet",
+        "segment": "small-business",
+        "before": 36,
+        "after": 37
+      },
+      {
+        "slug": "kyc-hub",
+        "name": "KYC Hub",
+        "segment": "small-business",
+        "before": 42,
+        "after": 37
+      },
+      {
+        "slug": "first-aml",
+        "name": "First AML",
+        "segment": "small-business",
+        "before": 38,
+        "after": 40
+      },
+      {
+        "slug": "persona",
+        "name": "Persona",
+        "segment": "small-business",
+        "before": 38,
+        "after": 40
+      },
+      {
+        "slug": "signzy",
+        "name": "Signzy",
+        "segment": "small-business",
+        "before": 38,
+        "after": 40
+      },
+      {
+        "slug": "amiqus",
+        "name": "Amiqus",
+        "segment": "small-business",
+        "before": 42,
+        "after": 43
+      },
+      {
+        "slug": "footprint",
+        "name": "Footprint",
+        "segment": "uk-eu",
+        "before": 42,
+        "after": 34
+      },
+      {
+        "slug": "cobalt-intelligence",
+        "name": "Cobalt Intelligence",
+        "segment": "uk-eu",
+        "before": 38,
+        "after": 39
+      },
+      {
+        "slug": "au10tix",
+        "name": "AU10TIX",
+        "segment": "uk-eu",
+        "before": 39,
+        "after": 40
+      },
+      {
+        "slug": "kyc-hub",
+        "name": "KYC Hub",
+        "segment": "uk-eu",
+        "before": 43,
+        "after": 40
+      },
+      {
+        "slug": "first-aml",
+        "name": "First AML",
+        "segment": "uk-eu",
+        "before": 40,
+        "after": 42
+      },
+      {
+        "slug": "persona",
+        "name": "Persona",
+        "segment": "uk-eu",
+        "before": 40,
+        "after": 42
+      },
+      {
+        "slug": "creditsafe",
+        "name": "Creditsafe",
+        "segment": "enterprise",
+        "before": 17,
+        "after": 4
+      },
+      {
+        "slug": "bureau",
+        "name": "Bureau",
+        "segment": "enterprise",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "slug": "idenfy",
+        "name": "iDenfy",
+        "segment": "enterprise",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "slug": "sardine",
+        "name": "Sardine",
+        "segment": "enterprise",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "slug": "sumsub",
+        "name": "Sumsub",
+        "segment": "enterprise",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "slug": "trulioo",
+        "name": "Trulioo",
+        "segment": "enterprise",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "slug": "didit",
+        "name": "Didit",
+        "segment": "enterprise",
+        "before": 11,
+        "after": 12
+      },
+      {
+        "slug": "au10tix",
+        "name": "AU10TIX",
+        "segment": "enterprise",
+        "before": 12,
+        "after": 13
+      },
+      {
+        "slug": "veriff",
+        "name": "Veriff",
+        "segment": "enterprise",
+        "before": 13,
+        "after": 14
+      },
+      {
+        "slug": "moodys",
+        "name": "Moody’s (Orbis, kompany)",
+        "segment": "enterprise",
+        "before": 14,
+        "after": 15
+      },
+      {
+        "slug": "smartsearch",
+        "name": "SmartSearch",
+        "segment": "enterprise",
+        "before": 14,
+        "after": 15
+      },
+      {
+        "slug": "thekyb",
+        "name": "TheKYB",
+        "segment": "enterprise",
+        "before": 16,
+        "after": 17
+      },
+      {
+        "slug": "alloy",
+        "name": "Alloy",
+        "segment": "enterprise",
+        "before": 17,
+        "after": 18
+      },
+      {
+        "slug": "gbg",
+        "name": "GBG",
+        "segment": "enterprise",
+        "before": 17,
+        "after": 18
+      },
+      {
+        "slug": "global-database",
+        "name": "Global Database",
+        "segment": "enterprise",
+        "before": 17,
+        "after": 18
+      },
+      {
+        "slug": "lexisnexis",
+        "name": "LexisNexis Risk Solutions",
+        "segment": "enterprise",
+        "before": 17,
+        "after": 18
+      },
+      {
+        "slug": "middesk",
+        "name": "Middesk",
+        "segment": "enterprise",
+        "before": 17,
+        "after": 18
+      },
+      {
+        "slug": "footprint",
+        "name": "Footprint",
+        "segment": "enterprise",
+        "before": 33,
+        "after": 26
+      },
+      {
+        "slug": "dun-bradstreet",
+        "name": "Dun & Bradstreet",
+        "segment": "enterprise",
+        "before": 28,
+        "after": 29
+      },
+      {
+        "slug": "know-your-customer",
+        "name": "Know Your Customer",
+        "segment": "enterprise",
+        "before": 28,
+        "after": 29
+      },
+      {
+        "slug": "kyckr",
+        "name": "Kyckr",
+        "segment": "enterprise",
+        "before": 28,
+        "after": 29
+      },
+      {
+        "slug": "certaby",
+        "name": "Certaby",
+        "segment": "enterprise",
+        "before": 31,
+        "after": 32
+      },
+      {
+        "slug": "kycaid",
+        "name": "KYCAID",
+        "segment": "enterprise",
+        "before": 32,
+        "after": 33
+      },
+      {
+        "slug": "kyc-hub",
+        "name": "KYC Hub",
+        "segment": "enterprise",
+        "before": 39,
+        "after": 35
+      },
+      {
+        "slug": "ondorse",
+        "name": "Ondorse",
+        "segment": "enterprise",
+        "before": 35,
+        "after": 36
+      },
+      {
+        "slug": "companystack",
+        "name": "CompanyStack",
+        "segment": "enterprise",
+        "before": 36,
+        "after": 37
+      },
+      {
+        "slug": "enigma",
+        "name": "Enigma",
+        "segment": "enterprise",
+        "before": 36,
+        "after": 37
+      },
+      {
+        "slug": "endole",
+        "name": "Endole",
+        "segment": "enterprise",
+        "before": 38,
+        "after": 39
+      },
+      {
+        "slug": "amiqus",
+        "name": "Amiqus",
+        "segment": "enterprise",
+        "before": 39,
+        "after": 40
+      }
+    ],
+    "criteriaChanges": [],
+    "factChanges": [
+      {
+        "slug": "baselayer",
+        "name": "Baselayer",
+        "fields": [
+          "coverage"
+        ]
+      },
+      {
+        "slug": "certaby",
+        "name": "Certaby",
+        "fields": [
+          "free_start",
+          "minimum"
+        ]
+      },
+      {
+        "slug": "cobalt-intelligence",
+        "name": "Cobalt Intelligence",
+        "fields": [
+          "note"
+        ]
+      },
+      {
+        "slug": "companystack",
+        "name": "CompanyStack",
+        "fields": [
+          "note"
+        ]
+      },
+      {
+        "slug": "creditsafe",
+        "name": "Creditsafe",
+        "fields": [
+          "kyc_too"
+        ]
+      },
+      {
+        "slug": "didit",
+        "name": "Didit",
+        "fields": [
+          "free_start"
+        ]
+      },
+      {
+        "slug": "dun-bradstreet",
+        "name": "Dun & Bradstreet",
+        "fields": [
+          "coverage"
+        ]
+      },
+      {
+        "slug": "endole",
+        "name": "Endole",
+        "fields": [
+          "free_start"
+        ]
+      },
+      {
+        "slug": "footprint",
+        "name": "Footprint",
+        "fields": [
+          "check_registry",
+          "check_pep",
+          "check_adverse_media"
+        ]
+      },
+      {
+        "slug": "global-database",
+        "name": "Global Database",
+        "fields": [
+          "coverage",
+          "names_us_registers"
+        ]
+      },
+      {
+        "slug": "kyc-hub",
+        "name": "KYC Hub",
+        "fields": [
+          "check_sanctions",
+          "check_pep",
+          "check_adverse_media",
+          "coverage"
+        ]
+      },
+      {
+        "slug": "kyckr",
+        "name": "Kyckr",
+        "fields": [
+          "coverage",
+          "names_us_registers"
+        ]
+      },
+      {
+        "slug": "moodys",
+        "name": "Moody’s (Orbis, kompany)",
+        "fields": [
+          "url"
+        ]
+      },
+      {
+        "slug": "opensanctions",
+        "name": "OpenSanctions",
+        "fields": [
+          "coverage"
+        ]
+      },
+      {
+        "slug": "shufti-pro",
+        "name": "Shufti Pro",
+        "fields": [
+          "minimum"
+        ]
+      },
+      {
+        "slug": "sonar",
+        "name": "SONAR",
+        "fields": [
+          "coverage",
+          "note"
+        ]
+      },
+      {
+        "slug": "trulioo",
+        "name": "Trulioo",
+        "fields": [
+          "coverage",
+          "names_us_registers"
+        ]
+      }
+    ]
   }
 }

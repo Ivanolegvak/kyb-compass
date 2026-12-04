@@ -1,16 +1,16 @@
 {
   "dataset": "KYB Compass",
-  "edition": "2026-11",
-  "updated": "2026-11-25",
+  "edition": "2026-12",
+  "updated": "2026-12-04",
   "license": "CC-BY-4.0",
   "source": "https://getsonar.report/kyb-compass",
   "article": "https://getsonar.report/kyb-compass/findings",
   "publisher": "SONAR (one of the providers compared, scored by the same rules)",
   "exchange_rates": {
     "source": "ECB euro reference rates",
-    "date": "2026-11-16",
-    "GBP": 0.8345,
-    "USD": 1.1014
+    "date": "2026-12-03",
+    "GBP": 0.834,
+    "USD": 1.0827
   },
   "fields": {
     "slug": "Stable identifier of the provider.",
@@ -95,7 +95,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Alloy: onboarding"
       ],
@@ -142,7 +142,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "Watchlist checks are shown on individuals in the KYB demo; the KYB page does not list sanctions, PEP or adverse media checks on the company.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Amiqus: home",
         "Amiqus: KYB",
@@ -193,7 +193,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "PEP and sanctions screening is listed for the enterprise tier of business verification.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "AU10TIX: home",
         "AU10TIX: business verification",
@@ -244,7 +244,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "Also checks merchant websites against the declared business. A free offer covers 5 web presence reports, not KYB.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Ballerine: home",
         "Ballerine: KYB and ownership"
@@ -272,7 +272,7 @@
       "check_adverse_media": "unknown",
       "check_documents": "unknown",
       "check_monitoring": "addon",
-      "coverage": "US businesses; international search in 76 jurisdictions",
+      "coverage": "US businesses; international search in 77 jurisdictions",
       "names_uk_registers": false,
       "names_eu_registers": false,
       "names_us_registers": true,
@@ -291,9 +291,9 @@
       "cost_5_checks_amount": 150,
       "cost_5_checks_currency": "USD",
       "cost_5_checks_from": true,
-      "cost_5_checks_eur": 136.19,
+      "cost_5_checks_eur": 138.54,
       "note": "Owners outside the US only in international enhanced profiles; monitoring on Enterprise.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Baselayer: pricing",
         "Baselayer: international products (docs)"
@@ -342,7 +342,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Bureau: home",
         "Bureau: KYB",
@@ -380,20 +380,20 @@
       "api": true,
       "mcp": false,
       "self_serve": true,
-      "free_start": "Free demo; API test key with 50 free checks",
+      "free_start": "API test key with 50 free checks",
       "kyc_too": true,
       "published_price": true,
       "no_minimum": true,
       "price": "£6.95 per UK company (KYB package on the pricing page)",
-      "minimum": "None (top up from £5); memberships from £19.99 a month optional",
+      "minimum": "None (top up from £10); memberships from £19.99 a month optional",
       "monthly_fee_amount": null,
       "monthly_fee_currency": null,
       "cost_5_checks_amount": 34.75,
       "cost_5_checks_currency": "GBP",
       "cost_5_checks_from": false,
-      "cost_5_checks_eur": 41.64,
+      "cost_5_checks_eur": 41.67,
       "note": "Its API page lists the KYB package at £3.99; the pricing page says £6.95. Companies House monitoring is sold separately, from £2.49 per company a month.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Certaby: pricing",
         "Certaby: API"
@@ -441,8 +441,8 @@
       "cost_5_checks_currency": null,
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
-      "note": "Its pricing page shows no prices, and its pages do not say whether there is a monthly minimum. The home page says 20 free lookups in one place and 80 free lookups after a demo in another. Each lookup returns a timestamped screenshot of the state record.",
-      "checked_on": "2026-11-17",
+      "note": "Its pricing page shows no prices, and its pages do not say whether there is a monthly minimum. The home page says 20 free lookups in one place, 80 free lookups after a demo in another, and \"Includes 80 free lookups. No credit card.\" at the top. Each lookup returns a timestamped screenshot of the state record.",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Cobalt Intelligence: home"
       ],
@@ -487,9 +487,9 @@
       "cost_5_checks_amount": 19,
       "cost_5_checks_currency": "GBP",
       "cost_5_checks_from": false,
-      "cost_5_checks_eur": 22.77,
-      "note": "Pages could not be opened on 2026-11-17 (browser check); facts as published on 2026-11-14.",
-      "checked_on": "2026-11-14",
+      "cost_5_checks_eur": 22.78,
+      "note": null,
+      "checked_on": "2026-12-04",
       "source_labels": [
         "CompanyStack: pricing"
       ],
@@ -536,7 +536,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "ComplyAdvantage: pricing"
       ],
@@ -583,7 +583,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "ComplyCube: pricing",
         "ComplyCube: KYB"
@@ -632,7 +632,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "Its API page does not say whether KYB reports are available through the API; a free sandbox is offered for the API.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Credas: home",
         "Credas: Know Your Business",
@@ -673,7 +673,7 @@
       "mcp": false,
       "self_serve": false,
       "free_start": "Free trial (form)",
-      "kyc_too": false,
+      "kyc_too": true,
       "published_price": false,
       "no_minimum": false,
       "price": "Not published (\"Get Quote\")",
@@ -685,7 +685,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Creditsafe: KYB checks",
         "Creditsafe: packages"
@@ -699,7 +699,7 @@
       "slug": "didit",
       "name": "Didit",
       "url": "https://didit.me",
-      "hq": "United States",
+      "hq": "San Francisco, United States",
       "kind": "kyc-kyb",
       "kind_label": "KYC platform with KYB",
       "ranked": true,
@@ -721,7 +721,7 @@
       "api": true,
       "mcp": true,
       "self_serve": true,
-      "free_start": "$10 free credit a month",
+      "free_start": "$10 free credit a month (work-email sign-ups); 14-day Scale trial, no card",
       "kyc_too": true,
       "published_price": true,
       "no_minimum": true,
@@ -732,9 +732,9 @@
       "cost_5_checks_amount": 10,
       "cost_5_checks_currency": "USD",
       "cost_5_checks_from": true,
-      "cost_5_checks_eur": 9.08,
-      "note": "Ongoing AML monitoring re-screens people and businesses daily, $0.07 per person a year; transaction monitoring is offered too. Registry change monitoring is \"coming soon\". Headquarters in San Francisco; the terms also name a Spanish entity in Barcelona.",
-      "checked_on": "2026-11-25",
+      "cost_5_checks_eur": 9.24,
+      "note": "Ongoing AML monitoring re-screens people and businesses daily, $0.07 per person a year; transaction monitoring is offered too. Registry change monitoring is \"coming soon\".",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Didit: pricing",
         "Didit: business verification"
@@ -783,7 +783,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "Beneficial ownership is an add-on module in RiskCenter Third Party. A free trial is offered through a sales contact.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Dow Jones: RiskCenter Third Party",
         "Dow Jones: Advanced Screening and Monitoring"
@@ -811,7 +811,7 @@
       "check_adverse_media": "yes",
       "check_documents": "unknown",
       "check_monitoring": "yes",
-      "coverage": "640M+ entities in 250+ markets",
+      "coverage": "650M+ entities in 250+ markets",
       "names_uk_registers": true,
       "names_eu_registers": false,
       "names_us_registers": false,
@@ -832,14 +832,16 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "MCP server access on request.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Dun & Bradstreet: compliance intelligence",
-        "Dun & Bradstreet: MCP server"
+        "Dun & Bradstreet: MCP server",
+        "Dun & Bradstreet: why D&B"
       ],
       "source_urls": [
         "https://www.dnb.co.uk/products/dnb-compliance-intelligence.html",
-        "https://www.dnb.co.uk/solutions/artificial-intelligence/connectors/dnb-mcp.html"
+        "https://www.dnb.co.uk/solutions/artificial-intelligence/connectors/dnb-mcp.html",
+        "https://www.dnb.co.uk/why-dnb.html"
       ]
     },
     {
@@ -868,7 +870,7 @@
       "api": true,
       "mcp": false,
       "self_serve": true,
-      "free_start": "Free basic platform",
+      "free_start": null,
       "kyc_too": false,
       "published_price": true,
       "no_minimum": false,
@@ -879,9 +881,9 @@
       "cost_5_checks_amount": 39,
       "cost_5_checks_currency": "GBP",
       "cost_5_checks_from": false,
-      "cost_5_checks_eur": 46.73,
+      "cost_5_checks_eur": 46.76,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Endole: pricing",
         "Endole: KYC checks"
@@ -928,9 +930,9 @@
       "cost_5_checks_amount": 12.5,
       "cost_5_checks_currency": "USD",
       "cost_5_checks_from": false,
-      "cost_5_checks_eur": 11.35,
+      "cost_5_checks_eur": 11.55,
       "note": "MCP access is listed on the Max plan.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Enigma: pricing",
         "Enigma: onboarding and KYB"
@@ -979,7 +981,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "API access is listed for plans above a $20k fixed spend. Screening and ongoing due diligence are separate features; the KYB page does not say they are part of the entity check.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "First AML: home",
         "First AML: KYB business verification",
@@ -1001,12 +1003,12 @@
       "ranked": true,
       "publisher": false,
       "focus": "KYC and KYB onboarding with AI compliance operations for banks",
-      "check_registry": "unknown",
+      "check_registry": "yes",
       "check_officers": "unknown",
       "check_owners": "yes",
       "check_sanctions": "yes",
-      "check_pep": "unknown",
-      "check_adverse_media": "unknown",
+      "check_pep": "yes",
+      "check_adverse_media": "yes",
       "check_documents": "unknown",
       "check_monitoring": "yes",
       "coverage": "No country count stated",
@@ -1030,7 +1032,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Footprint: home page",
         "Footprint: MCP (docs)"
@@ -1079,7 +1081,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "The KYB page does not mention an API; it lists CRM links and a Salesforce app.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "GBG: home",
         "GBG: know your business",
@@ -1088,7 +1090,7 @@
       "source_urls": [
         "https://www.gbg.com/en/",
         "https://www.gbg.com/en/assess-risk/know-your-business-kyb/",
-        "https://www.gbg.com/en/legal/"
+        "https://www.gbgplc.com/legal-and-regulatory/"
       ]
     },
     {
@@ -1109,10 +1111,10 @@
       "check_adverse_media": "unknown",
       "check_documents": "yes",
       "check_monitoring": "yes",
-      "coverage": "400+ registries in 200+ countries; Companies House and EU registers named",
+      "coverage": "400+ registries in 200+ countries; Companies House, EU registers and SEC EDGAR (US) named",
       "names_uk_registers": true,
       "names_eu_registers": true,
-      "names_us_registers": false,
+      "names_us_registers": true,
       "claims_100_plus_countries": true,
       "api": true,
       "mcp": true,
@@ -1128,9 +1130,9 @@
       "cost_5_checks_amount": 100,
       "cost_5_checks_currency": "GBP",
       "cost_5_checks_from": true,
-      "cost_5_checks_eur": 119.83,
+      "cost_5_checks_eur": 119.9,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Global Database: KYB verification"
       ],
@@ -1217,16 +1219,16 @@
       "kyc_too": false,
       "published_price": true,
       "no_minimum": true,
-      "price": "One-off company record from $19 (UK, Germany, Netherlands $19; France $89; highest band $119); US priced per state",
+      "price": "One-off company record from $9 (Germany $9; UK, Netherlands $19; France $89; highest band $119); US priced per state",
       "minimum": "None (one-off card payment, no subscription)",
       "monthly_fee_amount": null,
       "monthly_fee_currency": null,
-      "cost_5_checks_amount": 95,
+      "cost_5_checks_amount": 45,
       "cost_5_checks_currency": "USD",
       "cost_5_checks_from": true,
-      "cost_5_checks_eur": 86.25,
+      "cost_5_checks_eur": 41.56,
       "note": "A one-off record has the company profile, officers, ownership chain with percentages and registry filings, but no watchlist screening. Screening and monitoring are in the sales-led KYC platform.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Know Your Customer: home",
         "Know Your Customer: registry coverage",
@@ -1257,12 +1259,12 @@
       "check_registry": "yes",
       "check_officers": "unknown",
       "check_owners": "yes",
-      "check_sanctions": "unknown",
-      "check_pep": "unknown",
-      "check_adverse_media": "unknown",
+      "check_sanctions": "yes",
+      "check_pep": "yes",
+      "check_adverse_media": "yes",
       "check_documents": "unknown",
       "check_monitoring": "unknown",
-      "coverage": "\"Coverage across 190+ countries\" (identity checks); live registry data for businesses \"worldwide\"",
+      "coverage": "Identity documents \"from 240+ countries and territories\"; live registry data for businesses \"worldwide\"",
       "names_uk_registers": false,
       "names_eu_registers": false,
       "names_us_registers": false,
@@ -1283,7 +1285,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "No self-serve trial; a guided demo and a paid pilot instead. European HQ in London.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "KYC Hub: home",
         "KYC Hub: pricing",
@@ -1334,7 +1336,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": 50,
       "note": "Sanctions and PEP database screening and adverse media are add-ons at €0.10 each.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "KYCAID: pricing",
         "KYCAID: KYB"
@@ -1362,10 +1364,10 @@
       "check_adverse_media": "unknown",
       "check_documents": "yes",
       "check_monitoring": "yes",
-      "coverage": "300+ registers in 100+ countries, including the UK and all 27 EU states",
+      "coverage": "300+ registers in 100+ countries, including the UK, all 27 EU states and all 50 US states",
       "names_uk_registers": true,
       "names_eu_registers": true,
-      "names_us_registers": false,
+      "names_us_registers": true,
       "claims_100_plus_countries": true,
       "api": true,
       "mcp": false,
@@ -1383,7 +1385,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Kyckr: home page",
         "Kyckr: country coverage"
@@ -1432,12 +1434,14 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
-        "LexisNexis Risk Solutions: KYB"
+        "LexisNexis Risk Solutions: KYB",
+        "LexisNexis Risk Solutions: IDVerse"
       ],
       "source_urls": [
-        "https://risk.lexisnexis.com/global/en/business-solutions/kyb"
+        "https://lexisnexisrisk.com/en/business-services/c/kyb",
+        "https://lexisnexisrisk.com/en/business-services/products/idverse"
       ]
     },
     {
@@ -1479,7 +1483,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "LSEG: World-Check"
       ],
@@ -1526,20 +1530,22 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Middesk: platform",
+        "Middesk: verification",
         "Middesk: business onboarding pricing"
       ],
       "source_urls": [
         "https://www.middesk.com/platform",
+        "https://www.middesk.com/solutions/verification",
         "https://www.middesk.com/pricing/business-onboarding"
       ]
     },
     {
       "slug": "moodys",
       "name": "Moody’s (Orbis, kompany)",
-      "url": "https://www.moodys.com/web/en/us/kyc/products/entity-verification-api.html",
+      "url": "https://www.moodys.com/web/en/us/kyc/solutions/entity-ownership.html",
       "hq": "United States",
       "kind": "kyb",
       "kind_label": "KYB provider",
@@ -1575,14 +1581,16 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Moody’s: Entity Verification API",
-        "Moody’s: Orbis"
+        "Moody’s: Orbis",
+        "Moody’s: MCP application for Claude (press release)"
       ],
       "source_urls": [
-        "https://www.moodys.com/web/en/us/kyc/products/entity-verification-api.html",
-        "https://www.moodys.com/web/en/us/capabilities/company-reference-data/orbis.html"
+        "https://www.moodys.com/web/en/us/kyc/solutions/entity-ownership.html",
+        "https://www.moodys.com/web/en/us/capabilities/company-reference-data/orbis.html",
+        "https://www.moodys.com/web/en/us/media-relations/press-releases/moodys-brings-credit-and-compliance-workflows-directly-into-anthropics-claude.html"
       ]
     },
     {
@@ -1624,12 +1632,14 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
-        "North Data: premium"
+        "North Data: premium",
+        "North Data: data API"
       ],
       "source_urls": [
-        "https://www.northdata.com/_premium"
+        "https://www.northdata.com/_premium",
+        "https://www.northdata.com/_data"
       ]
     },
     {
@@ -1671,7 +1681,7 @@
       "cost_5_checks_from": true,
       "cost_5_checks_eur": 600,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Ondato: KYB pricing",
         "Ondato: business verification"
@@ -1720,7 +1730,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Ondorse: home",
         "Ondorse: privacy policy"
@@ -1769,11 +1779,13 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
+        "OpenCorporates: home",
         "OpenCorporates: pricing"
       ],
       "source_urls": [
+        "https://opencorporates.com/",
         "https://opencorporates.com/pricing/"
       ]
     },
@@ -1795,7 +1807,7 @@
       "check_adverse_media": "unknown",
       "check_documents": "no",
       "check_monitoring": "unknown",
-      "coverage": "No registry check (screening only); 480+ sources",
+      "coverage": "No registry check (screening only); 500+ sources",
       "names_uk_registers": false,
       "names_eu_registers": false,
       "names_us_registers": false,
@@ -1816,7 +1828,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "Free for non-commercial use under CC BY-NC 4.0. MCP server through its yente-client toolkit.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "OpenSanctions: home",
         "OpenSanctions: API"
@@ -1914,7 +1926,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "Sanctions screening is a separate product; the KYB page does not say it is included. API documentation requires a login.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Sardine: KYB",
         "Sardine: privacy policy",
@@ -1965,7 +1977,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Sayari: home"
       ],
@@ -2004,7 +2016,7 @@
       "published_price": false,
       "no_minimum": false,
       "price": "No separate KYB price: an add-on to Essentials (from $1.5 per verification)",
-      "minimum": "Not stated",
+      "minimum": "No minimum monthly commitment (pay as you go)",
       "monthly_fee_amount": null,
       "monthly_fee_currency": null,
       "cost_5_checks_amount": null,
@@ -2012,7 +2024,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Shufti Pro: pricing",
         "Shufti Pro: KYB"
@@ -2061,7 +2073,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Signicat: pricing",
         "Signicat: KYC and KYB platform"
@@ -2110,7 +2122,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "AML and PEP screening are separate APIs, not described as part of KYB.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Signzy: business verification",
         "Signzy: about"
@@ -2159,7 +2171,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "UBO data comes from Experian; sanctions and PEP lists from Dow Jones.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "SmartSearch: home",
         "SmartSearch: KYB checks",
@@ -2212,7 +2224,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "Its business onboarding page offers business entity verification, UBO identification and sanctions screening, and names Middesk, Baselayer, Kyckr, Markaaz and FIS as data sources.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Socure: business onboarding"
       ],
@@ -2238,7 +2250,7 @@
       "check_adverse_media": "yes",
       "check_documents": "no",
       "check_monitoring": "no",
-      "coverage": "Official registers in the UK, EU countries such as France, Estonia, Poland and Czechia, Norway and other countries listed on the methodology page; owners where the register publishes them",
+      "coverage": "Official registers in the UK, EU countries such as France, Poland, Czechia, Belgium and the Netherlands, Norway and other countries listed on the methodology page; owners where the register publishes them",
       "names_uk_registers": true,
       "names_eu_registers": true,
       "names_us_registers": false,
@@ -2258,8 +2270,8 @@
       "cost_5_checks_currency": "EUR",
       "cost_5_checks_from": false,
       "cost_5_checks_eur": 45,
-      "note": "No identity verification of people, no ongoing monitoring.",
-      "checked_on": "2026-11-17",
+      "note": "No identity verification of people.",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "SONAR: pricing",
         "SONAR: methodology",
@@ -2310,7 +2322,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Sumsub: pricing",
         "Sumsub: business verification",
@@ -2361,9 +2373,9 @@
       "cost_5_checks_amount": 15,
       "cost_5_checks_currency": "USD",
       "cost_5_checks_from": false,
-      "cost_5_checks_eur": 13.62,
+      "cost_5_checks_eur": 13.85,
       "note": "AML screening $3, documents at registry cost + 25%, monitoring +$0.50 per verification.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "TheKYB: pricing",
         "TheKYB: our data"
@@ -2412,7 +2424,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": "Sanctions screening uses LSEG World-Check; UBO chart covers owners of 5% or more.",
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Thirdfort: home",
         "Thirdfort: know your business",
@@ -2422,6 +2434,65 @@
         "https://www.thirdfort.com/",
         "https://www.thirdfort.com/product/know-your-business/",
         "https://www.thirdfort.com/legal/"
+      ]
+    },
+    {
+      "slug": "topograph",
+      "name": "Topograph",
+      "url": "https://www.topograph.co",
+      "hq": "France",
+      "kind": "data",
+      "kind_label": "Company data",
+      "ranked": false,
+      "publisher": false,
+      "focus": "Company data and official documents from registers, by API, for KYB",
+      "check_registry": "yes",
+      "check_officers": "yes",
+      "check_owners": "yes",
+      "check_sanctions": "yes",
+      "check_pep": "yes",
+      "check_adverse_media": "unknown",
+      "check_documents": "yes",
+      "check_monitoring": "yes",
+      "coverage": "170+ jurisdictions, including Companies House, EU registers and all 50 US states; shareholders in 66 and UBOs in 34 of them",
+      "names_uk_registers": true,
+      "names_eu_registers": true,
+      "names_us_registers": true,
+      "claims_100_plus_countries": true,
+      "api": true,
+      "mcp": true,
+      "self_serve": false,
+      "free_start": null,
+      "kyc_too": false,
+      "published_price": false,
+      "no_minimum": true,
+      "price": "Not published without an account (per request, priced per data point and country)",
+      "minimum": "No minimum commitment",
+      "monthly_fee_amount": null,
+      "monthly_fee_currency": null,
+      "cost_5_checks_amount": null,
+      "cost_5_checks_currency": null,
+      "cost_5_checks_from": false,
+      "cost_5_checks_eur": null,
+      "note": "Says it sits underneath compliance tools: your team reviews matches and makes decisions in its own system. Eligible live verification requests also screen people and companies against sanctions and PEP lists. A sandbox opens once the team approves your account, and its rate card only after sign-up.",
+      "checked_on": "2026-12-04",
+      "source_labels": [
+        "Topograph: home page",
+        "Topograph: coverage",
+        "Topograph: FAQ",
+        "Topograph: security",
+        "Topograph: MCP for agents",
+        "Topograph: API docs",
+        "Topograph: privacy policy"
+      ],
+      "source_urls": [
+        "https://www.topograph.co/",
+        "https://www.topograph.co/coverage",
+        "https://www.topograph.co/faq",
+        "https://www.topograph.co/security",
+        "https://www.topograph.co/developers/mcp",
+        "https://docs.topograph.co/",
+        "https://www.topograph.co/privacy-policy"
       ]
     },
     {
@@ -2442,10 +2513,10 @@
       "check_adverse_media": "unknown",
       "check_documents": "yes",
       "check_monitoring": "yes",
-      "coverage": "195+ countries; UK and EU registers named",
+      "coverage": "195+ countries; UK, EU and US registers named",
       "names_uk_registers": true,
       "names_eu_registers": true,
-      "names_us_registers": false,
+      "names_us_registers": true,
       "claims_100_plus_countries": true,
       "api": true,
       "mcp": true,
@@ -2463,7 +2534,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Trulioo: KYB business verification",
         "Trulioo: business verification overview (docs)"
@@ -2512,7 +2583,7 @@
       "cost_5_checks_from": false,
       "cost_5_checks_eur": null,
       "note": null,
-      "checked_on": "2026-11-17",
+      "checked_on": "2026-12-04",
       "source_labels": [
         "Veriff: pricing",
         "Veriff: business verification"

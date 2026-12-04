@@ -1,8 +1,8 @@
 # KYB Compass: KYB providers compared
 
-**KYB software pricing: what 43 providers charge and include, November 2026 edition.**
+**KYB software pricing: what 43 providers charge and include, December 2026 edition.**
 
-What 43 KYB and business verification providers charge and include, taken only from each provider’s own pricing, product and documentation pages, with four rankings by need under published weights. Updated monthly. Current edition: **November 2026** (`2026-11`, published 2026-11-17, corrected 2026-11-25).
+What 43 KYB and business verification providers charge and include, taken only from each provider’s own pricing, product and documentation pages, with four rankings by need under published weights. Updated monthly. Current edition: **December 2026** (`2026-12`, published 2026-12-04).
 
 - Article: https://getsonar.report/kyb-compass/findings
 - Interactive comparison, filters and the cost-versus-depth map: https://getsonar.report/kyb-compass
@@ -10,35 +10,35 @@ What 43 KYB and business verification providers charge and include, taken only f
 
 Published by SONAR (https://getsonar.report), a KYB due-diligence tool that is one of the providers compared and is scored by the same rules. SONAR is not a regulated AML or KYC provider, and this dataset compares published offers, not data quality.
 
-## Key findings (November 2026)
+## Key findings (December 2026)
 
 - **The hardest part is finding out what a check costs.** Only 12 of the 43 providers publish a price for a business check. 23 of the 27 identity-verification platforms that also do KYB publish no KYB price; Sumsub, iDenfy and Veriff, for example, publish what checking a person costs, while company checks sit behind a sales contact or an enterprise plan.
-- **The monthly minimum matters more than the price per check.** For 5 company checks a month, the 5 pay-per-check providers with no monthly minimum cost €9 to €86 in total before VAT. KYB platforms that require a monthly plan charge from $150 (Baselayer) to €600 (Ondato) a month; UK company-data subscriptions include KYB checks from £19 a month (CompanyStack). If you check a handful of companies, look at the minimum before the unit price: it often decides the bill.
+- **The monthly minimum matters more than the price per check.** For 5 company checks a month, the 5 pay-per-check providers with no monthly minimum cost €9 to €50 in total before VAT. KYB platforms that require a monthly plan charge from $150 (Baselayer) to €600 (Ondato) a month; UK company-data subscriptions include KYB checks from £19 a month (CompanyStack). If you check a handful of companies, look at the minimum before the unit price: it often decides the bill.
 - **"200+ countries" does not tell you much.** 19 of the 43 providers name the UK or EU company registers they search. 14 others claim coverage in 150+ to 300+ countries or jurisdictions without naming a UK or EU register. If you work with companies in specific countries, ask for the list of registers for those countries before you buy.
-- **Few can be bought without a sales call.** 12 of the 43 providers let you buy KYB online without talking to sales, and 11 offer a free start without sales. 40 have an API and 16 an MCP server or similar connection that lets AI agents query live data.
+- **Few can be bought without a sales call.** 12 of the 43 providers let you buy KYB online without talking to sales, and 10 offer a free start without sales. 40 have an API and 16 an MCP server or similar connection that lets AI agents query live data.
 
 ### What 5 company checks a month cost, pay per check with no minimum
 
 | Provider | Cost of 5 checks | In euros |
 | --- | --- | --- |
-| Didit | from $10 | €9.08 |
-| Certaby | £34.75 | €41.64 |
+| Didit | from $10 | €9.24 |
+| Know Your Customer | from $45 | €41.56 |
+| Certaby | £34.75 | €41.67 |
 | SONAR | €45 | €45.00 |
 | KYCAID | €50 | €50.00 |
-| Know Your Customer | from $95 | €86.25 |
 
 ### Required monthly plans that include KYB
 
 | Provider | Monthly fee | In euros |
 | --- | --- | --- |
-| CompanyStack | £19 | €22.77 |
-| Endole | £39 | €46.73 |
-| Baselayer | $150 | €136.19 |
+| CompanyStack | £19 | €22.78 |
+| Endole | £39 | €46.76 |
+| Baselayer | $150 | €138.54 |
 | Ondato | €600 | €600.00 |
 
 The two tables show 9 of the 12 providers that publish a price. Enigma, TheKYB and Global Database fit neither, as they do not sell per check without a minimum and state no required monthly fee. Their minimum terms: Enigma: not stated whether the free plan can buy KYB credits; Pro $20 a month, Max $200 a month. TheKYB: 100 verifications to begin. Global Database: not stated for reports; agreements for API and monitoring.
 
-Prices are before VAT, converted at the ECB euro reference rates of 2026-11-16 (1 EUR = 0.8345 GBP = 1.1014 USD).
+Prices are before VAT, converted at the ECB euro reference rates of 2026-12-03 (1 EUR = 0.834 GBP = 1.0827 USD).
 
 ## Rankings by need (top 5)
 
@@ -91,17 +91,18 @@ A regulated firm or platform onboarding many business customers worldwide.
 | 1 | Ondato | 100 |
 | 1 | Shufti Pro | 100 |
 | 4 | Credas | 95.6 |
+| 4 | Creditsafe | 95.6 |
 | 4 | Socure | 95.6 |
 
 ## Disclosure
 
-SONAR publishes KYB Compass and is one of the 43 providers, scored by exactly the same rules. In “A few checks a month” it ranks 3rd of 43, behind Didit and Certaby; in “UK and EU counterparties” it ranks 2nd of 43, behind Didit; in “API for developers and AI agents” it shares first place with 4 others (Baselayer, CompanyStack, Didit and Enigma); and in “Onboarding at volume” it ranks 41st of 43. What SONAR does not do: no identity verification of people, no ongoing monitoring. If something about a provider is wrong, email ivan@getsonar.report with the page that shows it and we will correct it.
+SONAR publishes KYB Compass and is one of the 43 providers, scored by exactly the same rules. In “A few checks a month” it ranks 3rd of 43, behind Didit and Certaby; in “UK and EU counterparties” it ranks 2nd of 43, behind Didit; in “API for developers and AI agents” it shares first place with 4 others (Baselayer, CompanyStack, Didit and Enigma); and in “Onboarding at volume” it ranks 41st of 43. What SONAR does not do: no identity verification of people. If something about a provider is wrong, email ivan@getsonar.report with the page that shows it and we will correct it.
 
 ## Files
 
 | File | What it holds |
 | --- | --- |
-| vendors.csv | Every provider (50 rows: 43 ranked, 7 data and screening tools listed but not ranked), one row each, the fields below. |
+| vendors.csv | Every provider (51 rows: 43 ranked, 8 data and screening tools listed but not ranked), one row each, the fields below. |
 | vendors.json | The same rows as JSON, with the edition and licence. |
 | rankings.json | The four segments: who they are for, criteria with weights, and every ranked provider’s rank and score. |
 | editions/<YYYY-MM>.json | The frozen data and rankings of each monthly edition. |
@@ -159,9 +160,9 @@ SONAR publishes KYB Compass and is one of the 43 providers, scored by exactly th
 
 ## How to cite
 
-SONAR (2026). KYB Compass: KYB providers compared, November 2026 edition [Data set]. https://getsonar.report/kyb-compass. Licensed under CC BY 4.0.
+SONAR (2026). KYB Compass: KYB providers compared, December 2026 edition [Data set]. https://getsonar.report/kyb-compass. Licensed under CC BY 4.0.
 
-Link the edition you used: `editions/2026-11.json`. When you quote a number, quote the edition month too: prices and features change.
+Link the edition you used: `editions/2026-12.json`. When you quote a number, quote the edition month too: prices and features change.
 
 ## Corrections
 
