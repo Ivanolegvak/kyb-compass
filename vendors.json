@@ -1,7 +1,7 @@
 {
   "dataset": "KYB Compass",
   "edition": "2026-12",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "license": "CC-BY-4.0",
   "source": "https://getsonar.report/kyb-compass",
   "article": "https://getsonar.report/kyb-compass/findings",
@@ -2249,7 +2249,7 @@
       "check_pep": "yes",
       "check_adverse_media": "yes",
       "check_documents": "no",
-      "check_monitoring": "no",
+      "check_monitoring": "addon",
       "coverage": "Official registers in the UK, EU countries such as France, Poland, Czechia, Belgium and the Netherlands, Norway and other countries listed on the methodology page; owners where the register publishes them",
       "names_uk_registers": true,
       "names_eu_registers": true,
@@ -2270,7 +2270,7 @@
       "cost_5_checks_currency": "EUR",
       "cost_5_checks_from": false,
       "cost_5_checks_eur": 45,
-      "note": "No identity verification of people.",
+      "note": "No identity verification of people. Company monitoring comes with the Team plan (€79 a month: up to 25 companies, checked weekly) and up; pay per report has none.",
       "checked_on": "2026-12-04",
       "source_labels": [
         "SONAR: pricing",

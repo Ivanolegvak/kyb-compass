@@ -7,7 +7,7 @@ authors:
   - name: "SONAR"
     website: "https://getsonar.report"
 version: "2026-12"
-date-released: "2026-12-04"
+date-released: "2026-12-05"
 license: CC-BY-4.0
 url: "https://getsonar.report/kyb-compass"
 repository: "https://github.com/Ivanolegvak/kyb-compass"

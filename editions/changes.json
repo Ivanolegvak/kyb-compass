@@ -40,6 +40,13 @@
     },
     "rankMoves": [
       {
+        "slug": "sonar",
+        "name": "SONAR",
+        "segment": "small-business",
+        "before": 3,
+        "after": 2
+      },
+      {
         "slug": "baselayer",
         "name": "Baselayer",
         "segment": "small-business",
@@ -355,11 +362,18 @@
         "after": 39
       },
       {
+        "slug": "sonar",
+        "name": "SONAR",
+        "segment": "enterprise",
+        "before": 41,
+        "after": 40
+      },
+      {
         "slug": "amiqus",
         "name": "Amiqus",
         "segment": "enterprise",
         "before": 39,
-        "after": 40
+        "after": 41
       }
     ],
     "criteriaChanges": [],
@@ -481,6 +495,7 @@
         "slug": "sonar",
         "name": "SONAR",
         "fields": [
+          "check_monitoring",
           "coverage",
           "note"
         ]

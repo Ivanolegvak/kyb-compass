@@ -2,7 +2,7 @@
 
 **KYB software pricing: what 43 providers charge and include, December 2026 edition.**
 
-What 43 KYB and business verification providers charge and include, taken only from each provider’s own pricing, product and documentation pages, with four rankings by need under published weights. Updated monthly. Current edition: **December 2026** (`2026-12`, published 2026-12-04).
+What 43 KYB and business verification providers charge and include, taken only from each provider’s own pricing, product and documentation pages, with four rankings by need under published weights. Updated monthly. Current edition: **December 2026** (`2026-12`, published 2026-12-04, corrected 2026-12-05).
 
 - Article: https://getsonar.report/kyb-compass/findings
 - Interactive comparison, filters and the cost-versus-depth map: https://getsonar.report/kyb-compass
@@ -52,7 +52,7 @@ A small business or agency checking suppliers, partners or customers now and the
 | --- | --- | --- |
 | 1 | Didit | 97.5 |
 | 2 | Certaby | 96.3 |
-| 3 | SONAR (publisher) | 95 |
+| 2 | SONAR (publisher) | 96.3 |
 | 4 | KYCAID | 92.5 |
 | 5 | Know Your Customer | 82.5 |
 
@@ -63,7 +63,7 @@ A business that deals with companies registered in the UK and the EU.
 | Rank | Provider | Score |
 | --- | --- | --- |
 | 1 | Didit | 95.6 |
-| 2 | SONAR (publisher) | 91.3 |
+| 2 | SONAR (publisher) | 93.4 |
 | 3 | Know Your Customer | 86.9 |
 | 4 | Global Database | 85.6 |
 | 5 | Sumsub | 71.3 |
@@ -96,7 +96,7 @@ A regulated firm or platform onboarding many business customers worldwide.
 
 ## Disclosure
 
-SONAR publishes KYB Compass and is one of the 43 providers, scored by exactly the same rules. In “A few checks a month” it ranks 3rd of 43, behind Didit and Certaby; in “UK and EU counterparties” it ranks 2nd of 43, behind Didit; in “API for developers and AI agents” it shares first place with 4 others (Baselayer, CompanyStack, Didit and Enigma); and in “Onboarding at volume” it ranks 41st of 43. What SONAR does not do: no identity verification of people. If something about a provider is wrong, email ivan@getsonar.report with the page that shows it and we will correct it.
+SONAR publishes KYB Compass and is one of the 43 providers, scored by exactly the same rules. In “A few checks a month” it shares second place with Certaby; in “UK and EU counterparties” it ranks 2nd of 43, behind Didit; in “API for developers and AI agents” it shares first place with 4 others (Baselayer, CompanyStack, Didit and Enigma); and in “Onboarding at volume” it ranks 40th of 43. What SONAR does not do: no identity verification of people. Company monitoring comes with the Team plan (€79 a month: up to 25 companies, checked weekly) and up; pay per report has none. If something about a provider is wrong, email ivan@getsonar.report with the page that shows it and we will correct it.
 
 ## Files
 
